@@ -138,3 +138,7 @@ void DeliriumTVocalsAudioProcessorEditor::resized()
         }
     }
 }
+juce::AudioProcessorEditor* DeliriumTVocalsAudioProcessor::createEditor()
+{
+    return new DeliriumTVocalsAudioProcessorEditor(*this);
+}
